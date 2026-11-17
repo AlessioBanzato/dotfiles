@@ -18,7 +18,7 @@ alias cl="clear"
 alias copate="systemctl poweroff"
 
 alias reload_waybar="pkill waybar && waybar & disown"
-
+alias reload_hyprpaper="pkill hyprpaper && hyprpaper & disown"
 alias full-upgrade="sudo pacman -Syu"
 
 case ${TERM} in
