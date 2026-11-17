@@ -20,3 +20,5 @@
  '(org-level-6 ((t (:inherit default :weight bold :font "JetBrainsMono Nerd Font" :foreground "#FFB86C"))))
  '(org-level-7 ((t (:inherit default :weight bold :font "JetBrainsMono Nerd Font" :foreground "#F1FA8C"))))
  '(org-level-8 ((t (:inherit default :weight bold :font "JetBrainsMono Nerd Font" :foreground "#33FFBD")))))
+
+;; -*- lexical-binding: nil; -*-
