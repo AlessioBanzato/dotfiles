@@ -21,10 +21,9 @@ hl.monitor({
     mode     = "1920x1080@60",
     position = "1536x0",
     scale    = "1",
+    cm = "srgb",
+    sdr_eotf = "gamma22"
 })
-
--- monitor = eDP-1, 1920x1080@59.97700, 0x0, 1.25
--- monitor = HDMI-A-1, 1920x1080@60, 1536x0, 1
 
 ---------------------
 ---- MY PROGRAMS ----
