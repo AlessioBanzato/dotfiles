@@ -15,10 +15,17 @@ I tried to separate general configs from theme customizations. The `main` branch
 ├── .config
 │   ├── alacritty
 │   ├── doom
+│   ├── dunst
 │   ├── hypr
+│   ├── kanshi
 │   ├── neofetch
+│   ├── niri
+│   │   └── dms
 │   ├── rofi
+│   │   ├── scripts
+│   │   └── themes
 │   └── waybar
+│       ├── colors
 │       └── scripts
 ├── .local
 │   └── share
